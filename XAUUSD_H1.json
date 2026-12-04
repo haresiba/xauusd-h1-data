@@ -3,66 +3,21 @@
   "symbol": "XAUUSD",
   "timeframe": "1h",
   "source": "BiQuote",
-  "requestedFrom": "2026-10-05T16:58:30.258Z",
-  "requestedTo": "2026-12-04T16:58:30.258Z",
-  "fetchedAt": "2026-12-04T16:58:30.258Z",
+  "requestedFrom": "2026-10-05T23:54:40.070Z",
+  "requestedTo": "2026-12-04T23:54:40.070Z",
+  "fetchedAt": "2026-12-04T23:54:40.070Z",
   "closedBarCount": 168,
   "minimum720Satisfied": false,
   "latestClosedBar": {
-    "time": "2026-12-04T15:00:00Z",
-    "open": 3725.932,
-    "high": 3741.503,
-    "low": 3712.226,
-    "close": 3732.996,
+    "time": "2026-12-04T20:00:00Z",
+    "open": 3784.787,
+    "high": 3790.014,
+    "low": 3778.616,
+    "close": 3786.567,
     "volume": 0,
-    "tickVolume": 17578
+    "tickVolume": 12783
   },
   "bars": [
-    {
-      "time": "2026-11-25T03:00:00Z",
-      "open": 3550.9115,
-      "high": 3561.0445,
-      "low": 3546.6675,
-      "close": 3548.0845,
-      "volume": 0,
-      "tickVolume": 10785
-    },
-    {
-      "time": "2026-11-25T04:00:00Z",
-      "open": 3547.9465,
-      "high": 3557.6065,
-      "low": 3542.9825,
-      "close": 3549.2135,
-      "volume": 0,
-      "tickVolume": 8385
-    },
-    {
-      "time": "2026-11-25T05:00:00Z",
-      "open": 3549.5515,
-      "high": 3550.6885,
-      "low": 3522.5505,
-      "close": 3523.3855,
-      "volume": 0,
-      "tickVolume": 12643
-    },
-    {
-      "time": "2026-11-25T06:00:00Z",
-      "open": 3523.6335,
-      "high": 3530.4875,
-      "low": 3512.5235,
-      "close": 3516.2775,
-      "volume": 0,
-      "tickVolume": 13524
-    },
-    {
-      "time": "2026-11-25T07:00:00Z",
-      "open": 3516.0555,
-      "high": 3532.1785,
-      "low": 3514.2015,
-      "close": 3523.6035,
-      "volume": 0,
-      "tickVolume": 10773
-    },
     {
       "time": "2026-11-25T08:00:00Z",
       "open": 3523.4765,
@@ -1529,6 +1484,51 @@
       "close": 3732.996,
       "volume": 0,
       "tickVolume": 17578
+    },
+    {
+      "time": "2026-12-04T16:00:00Z",
+      "open": 3732.742,
+      "high": 3769.573,
+      "low": 3732.742,
+      "close": 3766.344,
+      "volume": 0,
+      "tickVolume": 13192
+    },
+    {
+      "time": "2026-12-04T17:00:00Z",
+      "open": 3766.23,
+      "high": 3773.499,
+      "low": 3760.159,
+      "close": 3763.521,
+      "volume": 0,
+      "tickVolume": 9824
+    },
+    {
+      "time": "2026-12-04T18:00:00Z",
+      "open": 3763.465,
+      "high": 3768.935,
+      "low": 3755.052,
+      "close": 3767.127,
+      "volume": 0,
+      "tickVolume": 9913
+    },
+    {
+      "time": "2026-12-04T19:00:00Z",
+      "open": 3767.388,
+      "high": 3789.724,
+      "low": 3766.178,
+      "close": 3784.51,
+      "volume": 0,
+      "tickVolume": 9342
+    },
+    {
+      "time": "2026-12-04T20:00:00Z",
+      "open": 3784.787,
+      "high": 3790.014,
+      "low": 3778.616,
+      "close": 3786.567,
+      "volume": 0,
+      "tickVolume": 12783
     }
   ]
 }
