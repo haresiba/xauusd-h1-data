@@ -3,9 +3,9 @@
   "symbol": "XAUUSD",
   "timeframe": "1h",
   "source": "BiQuote",
-  "requestedFrom": "2026-10-21T16:07:56.992Z",
-  "requestedTo": "2026-12-20T16:07:56.992Z",
-  "fetchedAt": "2026-12-20T16:07:56.992Z",
+  "requestedFrom": "2026-10-21T20:03:05.051Z",
+  "requestedTo": "2026-12-20T20:03:05.051Z",
+  "fetchedAt": "2026-12-20T20:03:05.051Z",
   "closedBarCount": 168,
   "minimum720Satisfied": false,
   "latestClosedBar": {
