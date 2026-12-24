@@ -3,57 +3,21 @@
   "symbol": "XAUUSD",
   "timeframe": "1h",
   "source": "BiQuote",
-  "requestedFrom": "2026-10-24T20:40:07.838Z",
-  "requestedTo": "2026-12-23T20:40:07.838Z",
-  "fetchedAt": "2026-12-23T20:40:07.838Z",
+  "requestedFrom": "2026-10-25T01:27:29.934Z",
+  "requestedTo": "2026-12-24T01:27:29.934Z",
+  "fetchedAt": "2026-12-24T01:27:29.934Z",
   "closedBarCount": 168,
   "minimum720Satisfied": false,
   "latestClosedBar": {
-    "time": "2026-12-23T19:00:00Z",
-    "open": 3606.627,
-    "high": 3612.691,
-    "low": 3604.666,
-    "close": 3611.119,
+    "time": "2026-12-24T00:00:00Z",
+    "open": 3617.128,
+    "high": 3621.816,
+    "low": 3611.821,
+    "close": 3612.809,
     "volume": 0,
-    "tickVolume": 4679
+    "tickVolume": 4757
   },
   "bars": [
-    {
-      "time": "2026-12-14T13:00:00Z",
-      "open": 3710.981,
-      "high": 3712.684,
-      "low": 3694.336,
-      "close": 3708.216,
-      "volume": 0,
-      "tickVolume": 11621
-    },
-    {
-      "time": "2026-12-14T14:00:00Z",
-      "open": 3707.912,
-      "high": 3709.7,
-      "low": 3682.107,
-      "close": 3683.231,
-      "volume": 0,
-      "tickVolume": 14255
-    },
-    {
-      "time": "2026-12-14T15:00:00Z",
-      "open": 3683.093,
-      "high": 3686.317,
-      "low": 3664.983,
-      "close": 3671.097,
-      "volume": 0,
-      "tickVolume": 14272
-    },
-    {
-      "time": "2026-12-14T16:00:00Z",
-      "open": 3670.74,
-      "high": 3678.726,
-      "low": 3660.483,
-      "close": 3663.008,
-      "volume": 0,
-      "tickVolume": 11213
-    },
     {
       "time": "2026-12-14T17:00:00Z",
       "open": 3662.709,
@@ -1529,6 +1493,42 @@
       "close": 3611.119,
       "volume": 0,
       "tickVolume": 4679
+    },
+    {
+      "time": "2026-12-23T20:00:00Z",
+      "open": 3611.067,
+      "high": 3622.773,
+      "low": 3609.656,
+      "close": 3619.907,
+      "volume": 0,
+      "tickVolume": 5840
+    },
+    {
+      "time": "2026-12-23T21:00:00Z",
+      "open": 3620.478,
+      "high": 3626.091,
+      "low": 3619.94,
+      "close": 3624.31,
+      "volume": 0,
+      "tickVolume": 3909
+    },
+    {
+      "time": "2026-12-23T23:00:00Z",
+      "open": 3624.104,
+      "high": 3629.504,
+      "low": 3615.921,
+      "close": 3617.074,
+      "volume": 0,
+      "tickVolume": 3843
+    },
+    {
+      "time": "2026-12-24T00:00:00Z",
+      "open": 3617.128,
+      "high": 3621.816,
+      "low": 3611.821,
+      "close": 3612.809,
+      "volume": 0,
+      "tickVolume": 4757
     }
   ]
 }
