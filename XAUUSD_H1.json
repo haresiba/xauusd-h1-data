@@ -3,48 +3,21 @@
   "symbol": "XAUUSD",
   "timeframe": "1h",
   "source": "BiQuote",
-  "requestedFrom": "2026-11-01T18:43:00.586Z",
-  "requestedTo": "2026-12-31T18:43:00.586Z",
-  "fetchedAt": "2026-12-31T18:43:00.586Z",
+  "requestedFrom": "2026-11-02T00:31:23.415Z",
+  "requestedTo": "2027-01-01T00:31:23.415Z",
+  "fetchedAt": "2027-01-01T00:31:23.415Z",
   "closedBarCount": 168,
   "minimum720Satisfied": false,
   "latestClosedBar": {
-    "time": "2026-12-31T17:00:00Z",
-    "open": 3577.61,
-    "high": 3582.307,
-    "low": 3570.254,
-    "close": 3575.78,
+    "time": "2026-12-31T20:00:00Z",
+    "open": 3576.096,
+    "high": 3579.079,
+    "low": 3569.747,
+    "close": 3571.41,
     "volume": 0,
-    "tickVolume": 9298
+    "tickVolume": 6198
   },
   "bars": [
-    {
-      "time": "2026-12-21T08:00:00Z",
-      "open": 3651.33,
-      "high": 3652.269,
-      "low": 3640.295,
-      "close": 3645.783,
-      "volume": 0,
-      "tickVolume": 6355
-    },
-    {
-      "time": "2026-12-21T09:00:00Z",
-      "open": 3645.738,
-      "high": 3651.919,
-      "low": 3642.691,
-      "close": 3649.681,
-      "volume": 0,
-      "tickVolume": 5531
-    },
-    {
-      "time": "2026-12-21T10:00:00Z",
-      "open": 3649.465,
-      "high": 3650.176,
-      "low": 3642.096,
-      "close": 3644.243,
-      "volume": 0,
-      "tickVolume": 5232
-    },
     {
       "time": "2026-12-21T11:00:00Z",
       "open": 3644.28,
@@ -1529,6 +1502,33 @@
       "close": 3575.78,
       "volume": 0,
       "tickVolume": 9298
+    },
+    {
+      "time": "2026-12-31T18:00:00Z",
+      "open": 3575.881,
+      "high": 3589.154,
+      "low": 3573.973,
+      "close": 3577.45,
+      "volume": 0,
+      "tickVolume": 8747
+    },
+    {
+      "time": "2026-12-31T19:00:00Z",
+      "open": 3577.244,
+      "high": 3582.086,
+      "low": 3574.148,
+      "close": 3576.261,
+      "volume": 0,
+      "tickVolume": 5830
+    },
+    {
+      "time": "2026-12-31T20:00:00Z",
+      "open": 3576.096,
+      "high": 3579.079,
+      "low": 3569.747,
+      "close": 3571.41,
+      "volume": 0,
+      "tickVolume": 6198
     }
   ]
 }
